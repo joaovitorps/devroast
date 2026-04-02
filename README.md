@@ -9,21 +9,27 @@ DevRoast is a modern web application that analyzes your code and provides constr
 ## ✨ Features
 
 ### **Smart Code Analysis**
+
 DevRoast examines your code for quality, performance, and best practices. It looks beyond syntax to understand what your code actually does and how well it does it.
 
 ### **Language Support**
+
 Analyze code written in multiple programming languages. DevRoast understands the idioms and best practices specific to each language.
 
 ### **Diff Comparison**
+
 Submit different versions of your code and see exactly what changed. DevRoast highlights improvements, regressions, and interesting patterns across versions.
 
 ### **Leaderboard Rankings**
+
 See how your code scores compare to others in the community. Climb the rankings by improving code quality and implementing feedback.
 
 ### **Visual Feedback**
+
 Color-coded quality scores, syntax highlighting, and intuitive UI make it easy to understand where your code can improve.
 
 ### **Community Driven**
+
 Learn from others' roasts, see trending patterns, and improve your skills alongside a community of developers.
 
 ---
@@ -31,7 +37,8 @@ Learn from others' roasts, see trending patterns, and improve your skills alongs
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js 18+ 
+
+- Node.js 18+
 - npm or yarn
 
 ### Installation
@@ -85,7 +92,7 @@ Built with modern web technologies for a smooth, fast experience:
 
 ## 🎓 Built for NLW Operator 2026
 
-DevRoast was built during **[NLW Operator 2026](https://www.rocketseat.com.br)**, an event by **Rocketseat** that brings together developers to build innovative projects in just a few days. 
+DevRoast was built during **[NLW Operator 2026](https://www.rocketseat.com.br)**, an event by **Rocketseat** that brings together developers to build innovative projects in just a few days.
 
 If you're looking to level up your development skills, check out Rocketseat's courses and community resources.
 
@@ -126,7 +133,6 @@ devroast/
 │   └── lib/             # Utilities and helpers
 ├── public/              # Static assets
 ├── AGENTS.md            # Technical guidelines for developers
-├── tailwind.config.ts   # Tailwind design tokens
 └── package.json         # Project dependencies
 ```
 
@@ -137,34 +143,11 @@ devroast/
 For detailed technical information about project patterns, component architecture, and best practices, see `AGENTS.md`.
 
 Key principles:
+
 - **Single-file Component Architecture** - All composite components in one file with clear sections
 - **Tailwind Array Directives** - Type-safe styling without template literals
 - **React Context Pattern** - For component-level state management
 - **Accessibility First** - Using Base-UI for semantic, accessible components
-
----
-
-## 🐛 Found a Bug?
-
-If you discover an issue, please open an issue on GitHub with:
-- Clear description of the problem
-- Steps to reproduce
-- Expected vs actual behavior
-- Your environment (OS, Node version, etc.)
-
----
-
-## 📄 License
-
-This project is part of the NLW Operator event by Rocketseat. Check the LICENSE file for details.
-
----
-
-## 🙌 Support
-
-- 📚 Read the technical docs in `AGENTS.md`
-- 💬 Ask questions in issues or discussions
-- 🌟 Star the repo if you find it useful!
 
 ---
 
