@@ -135,8 +135,8 @@ TableRowLanguage.displayName = "TableRowLanguage";
 
 export {
   TableRow,
-  TableRowRank,
-  TableRowScore,
   TableRowCode,
   TableRowLanguage,
+  TableRowRank,
+  TableRowScore,
 };

@@ -160,4 +160,4 @@ DiffLineCode.displayName = "DiffLineCode";
 // EXPORTS
 // ============================================================================
 
-export { DiffLine, DiffLinePrefix, DiffLineCode };
+export { DiffLine, DiffLineCode, DiffLinePrefix };

@@ -83,4 +83,4 @@ CommentTextContent.displayName = "CommentTextContent";
 // EXPORTS
 // ============================================================================
 
-export { CommentText, CommentTextPrefix, CommentTextContent };
+export { CommentText, CommentTextContent, CommentTextPrefix };

@@ -1,19 +1,19 @@
 "use client";
 
 import * as React from "react";
-import { cn } from "@/lib/utils";
-import {
-  TableRow,
-  TableRowRank,
-  TableRowScore,
-  TableRowCode,
-  TableRowLanguage,
-} from "@/components/ui/table-row";
 import {
   CommentText,
-  CommentTextPrefix,
   CommentTextContent,
+  CommentTextPrefix,
 } from "@/components/ui/comment-text";
+import {
+  TableRow,
+  TableRowCode,
+  TableRowLanguage,
+  TableRowRank,
+  TableRowScore,
+} from "@/components/ui/table-row";
+import { cn } from "@/lib/utils";
 
 export interface LeaderboardEntry {
   rank: string;

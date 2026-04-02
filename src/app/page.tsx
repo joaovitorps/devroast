@@ -1,11 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { cn } from "@/lib/utils";
-import { HeroSection } from "@/components/home/hero-section";
 import { ActionsBar } from "@/components/home/actions-bar";
-import { StatsBar } from "@/components/home/stats-bar";
+import { HeroSection } from "@/components/home/hero-section";
 import { LeaderboardPreview } from "@/components/home/leaderboard-preview";
+import { StatsBar } from "@/components/home/stats-bar";
+import { cn } from "@/lib/utils";
 
 export default function HomePage() {
   const [code, setCode] = React.useState("");

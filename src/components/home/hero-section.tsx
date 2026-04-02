@@ -1,12 +1,12 @@
 "use client";
 
 import * as React from "react";
-import { cn } from "@/lib/utils";
 import {
   CommentText,
-  CommentTextPrefix,
   CommentTextContent,
+  CommentTextPrefix,
 } from "@/components/ui/comment-text";
+import { cn } from "@/lib/utils";
 
 interface HeroSectionProps extends React.HTMLAttributes<HTMLDivElement> {
   onCodeChange?: (code: string) => void;

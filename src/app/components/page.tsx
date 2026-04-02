@@ -1,29 +1,29 @@
 "use client";
 
-import { Badge, BadgeDot, BadgeContent } from "@/components/ui/badge";
+import { useState } from "react";
+import { Badge, BadgeContent, BadgeDot } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
+  CardDescription,
   CardHeader,
   CardTitle,
-  CardDescription,
 } from "@/components/ui/card";
 import { CodeBlock } from "@/components/ui/code-block";
 import {
   DiffLine,
-  DiffLinePrefix,
   DiffLineCode,
+  DiffLinePrefix,
 } from "@/components/ui/diff-line";
 import { ScoreRing } from "@/components/ui/score-ring";
 import {
   TableRow,
-  TableRowRank,
-  TableRowScore,
   TableRowCode,
   TableRowLanguage,
+  TableRowRank,
+  TableRowScore,
 } from "@/components/ui/table-row";
 import { Toggle } from "@/components/ui/toggle";
-import { useState } from "react";
 
 export default function ComponentsPage() {
   const [toggleState, setToggleState] = useState(false);

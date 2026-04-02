@@ -145,4 +145,4 @@ BadgeContent.displayName = "BadgeContent";
 // EXPORTS
 // ============================================================================
 
-export { Badge, BadgeDot, BadgeContent };
+export { Badge, BadgeContent, BadgeDot };

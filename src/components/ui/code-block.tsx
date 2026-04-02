@@ -10,15 +10,7 @@ interface CodeBlockProps {
 }
 
 const CodeBlock = React.forwardRef<HTMLDivElement, CodeBlockProps>(
-  (
-    {
-      code,
-      lineStart = 1,
-      fileName = "code.ts",
-      className,
-    },
-    ref
-  ) => {
+  ({ code, lineStart = 1, fileName = "code.ts", className }, ref) => {
     const lines = code.split("\n");
     const lineNumbers = Array.from(
       { length: lines.length },

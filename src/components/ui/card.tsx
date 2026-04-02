@@ -170,4 +170,4 @@ CardDescription.displayName = "CardDescription";
 // EXPORTS
 // ============================================================================
 
-export { Card, CardHeader, CardTitle, CardDescription };
+export { Card, CardDescription, CardHeader, CardTitle };
