@@ -386,11 +386,7 @@ function CodeBlockShowcase() {
 
   return (
     <div className="space-y-4">
-      <CodeBlock
-        code={codeExample}
-        language="javascript"
-        fileName="calculate.js"
-      />
+      <CodeBlock code={codeExample} fileName="calculate.js" />
       <div className="text-text-secondary text-sm p-4 bg-bg-surface border border-border-primary">
         <p>
           <strong>Note:</strong> CodeBlock is a server component. It renders on

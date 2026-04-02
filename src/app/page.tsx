@@ -16,10 +16,6 @@ export default function HomePage() {
     setCode(newCode);
   };
 
-  const handleClear = () => {
-    setCode("");
-  };
-
   const handleRoast = () => {
     if (!code.trim()) return;
 

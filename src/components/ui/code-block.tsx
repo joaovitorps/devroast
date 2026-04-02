@@ -4,7 +4,6 @@ import { cn } from "@/lib/utils";
 
 interface CodeBlockProps {
   code: string;
-  language?: string;
   lineStart?: number;
   fileName?: string;
   className?: string;
@@ -14,7 +13,6 @@ const CodeBlock = React.forwardRef<HTMLDivElement, CodeBlockProps>(
   (
     {
       code,
-      language = "typescript",
       lineStart = 1,
       fileName = "code.ts",
       className,

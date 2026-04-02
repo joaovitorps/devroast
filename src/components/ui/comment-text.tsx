@@ -17,16 +17,6 @@ const CommentTextContext = React.createContext<
   CommentTextContextType | undefined
 >(undefined);
 
-function useCommentTextContext(): CommentTextContextType {
-  const context = React.useContext(CommentTextContext);
-  if (!context) {
-    throw new Error(
-      "CommentText sub-components must be used within a CommentText component"
-    );
-  }
-  return context;
-}
-
 // ============================================================================
 // ROOT COMPONENT
 // ============================================================================
