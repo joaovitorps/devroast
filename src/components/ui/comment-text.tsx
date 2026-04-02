@@ -63,7 +63,8 @@ CommentText.displayName = "CommentText";
 // SUB-COMPONENTS
 // ============================================================================
 
-interface CommentTextPrefixProps extends React.HTMLAttributes<HTMLSpanElement> {}
+interface CommentTextPrefixProps
+  extends React.HTMLAttributes<HTMLSpanElement> {}
 
 const CommentTextPrefix = React.forwardRef<
   HTMLSpanElement,
@@ -76,7 +77,8 @@ const CommentTextPrefix = React.forwardRef<
 
 CommentTextPrefix.displayName = "CommentTextPrefix";
 
-interface CommentTextContentProps extends React.HTMLAttributes<HTMLSpanElement> {}
+interface CommentTextContentProps
+  extends React.HTMLAttributes<HTMLSpanElement> {}
 
 const CommentTextContent = React.forwardRef<
   HTMLSpanElement,

@@ -53,27 +53,27 @@ const Navbar = React.forwardRef<
         </span>
       </div>
 
-       {/* Navigation Links */}
-       <div className={cn(["flex", "items-center", "gap-6"])}>
-         <button
-           type="button"
-           className={cn([
-             "font-mono",
-             "text-xs",
-             "text-text-secondary",
-             "border-none",
-             "bg-transparent",
-             "cursor-pointer",
-             "transition-colors",
-             "duration-200",
-             "hover:text-text-primary",
-             "hover:cursor-pointer",
-             "active:text-text-primary",
-           ])}
-         >
-           leaderboard
-         </button>
-       </div>
+      {/* Navigation Links */}
+      <div className={cn(["flex", "items-center", "gap-6"])}>
+        <button
+          type="button"
+          className={cn([
+            "font-mono",
+            "text-xs",
+            "text-text-secondary",
+            "border-none",
+            "bg-transparent",
+            "cursor-pointer",
+            "transition-colors",
+            "duration-200",
+            "hover:text-text-primary",
+            "hover:cursor-pointer",
+            "active:text-text-primary",
+          ])}
+        >
+          leaderboard
+        </button>
+      </div>
     </nav>
   );
 });

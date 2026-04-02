@@ -2,7 +2,11 @@
 
 import * as React from "react";
 import { cn } from "@/lib/utils";
-import { CommentText, CommentTextPrefix, CommentTextContent } from "@/components/ui/comment-text";
+import {
+  CommentText,
+  CommentTextPrefix,
+  CommentTextContent,
+} from "@/components/ui/comment-text";
 
 interface HeroSectionProps extends React.HTMLAttributes<HTMLDivElement> {
   onCodeChange?: (code: string) => void;
@@ -27,30 +31,38 @@ const HeroSection = React.forwardRef<HTMLDivElement, HeroSectionProps>(
         )}
         {...props}
       >
-         {/* Title Section */}
-         <div className={cn(["flex", "flex-col", "items-center", "gap-3"])}>
-           <div className={cn(["flex", "items-center", "gap-3"])}>
-             <span
-               className={cn(["font-mono", "text-3xl", "font-bold", "text-accent-green"])}
-             >
-               $
-             </span>
-             <h1
-               className={cn([
-                 "font-mono",
-                 "text-3xl",
-                 "font-bold",
-                 "text-text-primary",
-               ])}
-             >
-               paste your code. get roasted.
-             </h1>
-            </div>
-            <CommentText size="sm">
-              <CommentTextPrefix />
-              <CommentTextContent>drop your code below and we&apos;ll rate it — brutally honest or full roast mode</CommentTextContent>
-            </CommentText>
+        {/* Title Section */}
+        <div className={cn(["flex", "flex-col", "items-center", "gap-3"])}>
+          <div className={cn(["flex", "items-center", "gap-3"])}>
+            <span
+              className={cn([
+                "font-mono",
+                "text-3xl",
+                "font-bold",
+                "text-accent-green",
+              ])}
+            >
+              $
+            </span>
+            <h1
+              className={cn([
+                "font-mono",
+                "text-3xl",
+                "font-bold",
+                "text-text-primary",
+              ])}
+            >
+              paste your code. get roasted.
+            </h1>
           </div>
+          <CommentText size="sm">
+            <CommentTextPrefix />
+            <CommentTextContent>
+              drop your code below and we&apos;ll rate it — brutally honest or
+              full roast mode
+            </CommentTextContent>
+          </CommentText>
+        </div>
 
         {/* Code Editor Block */}
         <div

@@ -31,24 +31,24 @@ const Toggle = React.forwardRef<HTMLDivElement, ToggleProps>(
         <button
           type="button"
           onClick={() => handleChange(!internalChecked)}
-           className={cn(
-             "relative",
-             "inline-flex",
-             "h-5.5",
-             "w-10",
-             "shrink-0",
-             "items-center",
-             "rounded-full",
-             "border-none",
-             "cursor-pointer",
-             "transition-colors",
-             "focus-visible:outline-none",
-             "focus-visible:ring-2",
-             "focus-visible:ring-accent-green",
-             "focus-visible:ring-offset-2",
-             "focus-visible:ring-offset-bg-page",
-             internalChecked ? "bg-accent-green" : "bg-border-primary"
-           )}
+          className={cn(
+            "relative",
+            "inline-flex",
+            "h-5.5",
+            "w-10",
+            "shrink-0",
+            "items-center",
+            "rounded-full",
+            "border-none",
+            "cursor-pointer",
+            "transition-colors",
+            "focus-visible:outline-none",
+            "focus-visible:ring-2",
+            "focus-visible:ring-accent-green",
+            "focus-visible:ring-offset-2",
+            "focus-visible:ring-offset-bg-page",
+            internalChecked ? "bg-accent-green" : "bg-border-primary"
+          )}
           role="switch"
           aria-checked={internalChecked}
         >
@@ -76,7 +76,7 @@ const Toggle = React.forwardRef<HTMLDivElement, ToggleProps>(
               "transition-colors",
               "duration-200",
               "enabled:hover:text-text-primary",
-              internalChecked ? "text-accent-green" : "text-text-secondary"
+              internalChecked ? "text-accent-green" : "text-text-secondary",
             ])}
           >
             {label}

@@ -36,9 +36,9 @@ const StatsBar = React.forwardRef<HTMLDivElement, StatsBarProps>(
             "transition-colors",
             "duration-200",
           ])}
-         >
-           {totalRoasted.toLocaleString('en-US')} codes roasted
-         </span>
+        >
+          {totalRoasted.toLocaleString("en-US")} codes roasted
+        </span>
         <span className={cn(["text-border-primary"])}>·</span>
         <span
           className={cn([

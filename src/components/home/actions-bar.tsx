@@ -4,7 +4,11 @@ import * as React from "react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Toggle } from "@/components/ui/toggle";
-import { CommentText, CommentTextPrefix, CommentTextContent } from "@/components/ui/comment-text";
+import {
+  CommentText,
+  CommentTextPrefix,
+  CommentTextContent,
+} from "@/components/ui/comment-text";
 
 interface ActionsBarProps extends React.HTMLAttributes<HTMLDivElement> {
   onRoast?: () => void;
@@ -25,7 +29,7 @@ const ActionsBar = React.forwardRef<HTMLDivElement, ActionsBarProps>(
       disabled = true,
       ...props
     },
-    ref,
+    ref
   ) => {
     return (
       <div
@@ -41,24 +45,24 @@ const ActionsBar = React.forwardRef<HTMLDivElement, ActionsBarProps>(
             "transition-opacity",
             "duration-300",
           ],
-          className,
+          className
         )}
         {...props}
       >
         {/* Left Actions */}
-         <div className={cn(["flex", "items-center", "gap-4"])}>
-            <div className={cn(["flex", "items-center", "gap-2"])}>
-              <Toggle
-                checked={roastMode}
-                onChange={onRoastModeChange}
-                label="roast mode"
-              />
-              <CommentText size="xs">
-                <CommentTextPrefix />
-                <CommentTextContent>maximum sarcasm enabled</CommentTextContent>
-              </CommentText>
-            </div>
-         </div>
+        <div className={cn(["flex", "items-center", "gap-4"])}>
+          <div className={cn(["flex", "items-center", "gap-2"])}>
+            <Toggle
+              checked={roastMode}
+              onChange={onRoastModeChange}
+              label="roast mode"
+            />
+            <CommentText size="xs">
+              <CommentTextPrefix />
+              <CommentTextContent>maximum sarcasm enabled</CommentTextContent>
+            </CommentText>
+          </div>
+        </div>
 
         {/* Right Actions */}
         <div className={cn(["flex", "items-center", "gap-3"])}>
@@ -73,7 +77,7 @@ const ActionsBar = React.forwardRef<HTMLDivElement, ActionsBarProps>(
         </div>
       </div>
     );
-  },
+  }
 );
 
 ActionsBar.displayName = "ActionsBar";

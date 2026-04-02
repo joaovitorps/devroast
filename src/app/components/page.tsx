@@ -2,11 +2,26 @@
 
 import { Badge, BadgeDot, BadgeContent } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import {
+  Card,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "@/components/ui/card";
 import { CodeBlock } from "@/components/ui/code-block";
-import { DiffLine, DiffLinePrefix, DiffLineCode } from "@/components/ui/diff-line";
+import {
+  DiffLine,
+  DiffLinePrefix,
+  DiffLineCode,
+} from "@/components/ui/diff-line";
 import { ScoreRing } from "@/components/ui/score-ring";
-import { TableRow, TableRowRank, TableRowScore, TableRowCode, TableRowLanguage } from "@/components/ui/table-row";
+import {
+  TableRow,
+  TableRowRank,
+  TableRowScore,
+  TableRowCode,
+  TableRowLanguage,
+} from "@/components/ui/table-row";
 import { Toggle } from "@/components/ui/toggle";
 import { useState } from "react";
 
@@ -84,39 +99,39 @@ export default function ComponentsPage() {
             </p>
           </div>
 
-           <div className="p-8 bg-bg-surface border border-border-primary">
-             <h3 className="text-lg font-bold mb-6">Variants</h3>
-             <div className="flex flex-wrap gap-6">
-               <Badge variant="critical">
-                 <BadgeDot />
-                 <BadgeContent>critical</BadgeContent>
-               </Badge>
-               <Badge variant="warning">
-                 <BadgeDot />
-                 <BadgeContent>warning</BadgeContent>
-               </Badge>
-               <Badge variant="good">
-                 <BadgeDot />
-                 <BadgeContent>good</BadgeContent>
-               </Badge>
-               <Badge variant="needs_serious_help">
-                 <BadgeDot />
-                 <BadgeContent>needs_serious_help</BadgeContent>
-               </Badge>
-             </div>
+          <div className="p-8 bg-bg-surface border border-border-primary">
+            <h3 className="text-lg font-bold mb-6">Variants</h3>
+            <div className="flex flex-wrap gap-6">
+              <Badge variant="critical">
+                <BadgeDot />
+                <BadgeContent>critical</BadgeContent>
+              </Badge>
+              <Badge variant="warning">
+                <BadgeDot />
+                <BadgeContent>warning</BadgeContent>
+              </Badge>
+              <Badge variant="good">
+                <BadgeDot />
+                <BadgeContent>good</BadgeContent>
+              </Badge>
+              <Badge variant="needs_serious_help">
+                <BadgeDot />
+                <BadgeContent>needs_serious_help</BadgeContent>
+              </Badge>
+            </div>
 
-             <div className="mt-8">
-               <h4 className="text-base font-bold mb-4">Without Dot</h4>
-               <div className="flex flex-wrap gap-6">
-                 <Badge variant="critical">
-                   <BadgeContent>critical</BadgeContent>
-                 </Badge>
-                 <Badge variant="good">
-                   <BadgeContent>good</BadgeContent>
-                 </Badge>
-               </div>
-             </div>
-           </div>
+            <div className="mt-8">
+              <h4 className="text-base font-bold mb-4">Without Dot</h4>
+              <div className="flex flex-wrap gap-6">
+                <Badge variant="critical">
+                  <BadgeContent>critical</BadgeContent>
+                </Badge>
+                <Badge variant="good">
+                  <BadgeContent>good</BadgeContent>
+                </Badge>
+              </div>
+            </div>
+          </div>
         </section>
 
         {/* Card Component Section */}
@@ -128,31 +143,48 @@ export default function ComponentsPage() {
             </p>
           </div>
 
-           <div className="p-8 bg-bg-surface border border-border-primary space-y-4">
-             <h3 className="text-lg font-bold mb-6">Variants</h3>
-             <div className="space-y-4 max-w-2xl">
-               <Card variant="critical">
-                 <CardHeader />
-                 <CardTitle>using var instead of const/let</CardTitle>
-                 <CardDescription>the var keyword is function-scoped rather than block-scoped, which can lead to unexpected behavior and bugs. modern javascript uses const for immutable bindings and let for mutable ones.</CardDescription>
-               </Card>
-               <Card variant="warning">
-                 <CardHeader />
-                 <CardTitle>Missing null checks</CardTitle>
-                 <CardDescription>accessing properties on potentially null or undefined values without checking can cause runtime errors. always validate data before using it.</CardDescription>
-               </Card>
-               <Card variant="good">
-                 <CardHeader />
-                 <CardTitle>Proper error handling</CardTitle>
-                 <CardDescription>using try-catch blocks and error boundaries ensures graceful error handling and better user experience when something goes wrong.</CardDescription>
-               </Card>
-               <Card variant="needs_serious_help">
-                 <CardHeader />
-                 <CardTitle>Infinite loop detected</CardTitle>
-                 <CardDescription>this loop never terminates because the exit condition is never met. ensure all loops have proper termination conditions to prevent freezing the application.</CardDescription>
-               </Card>
-             </div>
-           </div>
+          <div className="p-8 bg-bg-surface border border-border-primary space-y-4">
+            <h3 className="text-lg font-bold mb-6">Variants</h3>
+            <div className="space-y-4 max-w-2xl">
+              <Card variant="critical">
+                <CardHeader />
+                <CardTitle>using var instead of const/let</CardTitle>
+                <CardDescription>
+                  the var keyword is function-scoped rather than block-scoped,
+                  which can lead to unexpected behavior and bugs. modern
+                  javascript uses const for immutable bindings and let for
+                  mutable ones.
+                </CardDescription>
+              </Card>
+              <Card variant="warning">
+                <CardHeader />
+                <CardTitle>Missing null checks</CardTitle>
+                <CardDescription>
+                  accessing properties on potentially null or undefined values
+                  without checking can cause runtime errors. always validate
+                  data before using it.
+                </CardDescription>
+              </Card>
+              <Card variant="good">
+                <CardHeader />
+                <CardTitle>Proper error handling</CardTitle>
+                <CardDescription>
+                  using try-catch blocks and error boundaries ensures graceful
+                  error handling and better user experience when something goes
+                  wrong.
+                </CardDescription>
+              </Card>
+              <Card variant="needs_serious_help">
+                <CardHeader />
+                <CardTitle>Infinite loop detected</CardTitle>
+                <CardDescription>
+                  this loop never terminates because the exit condition is never
+                  met. ensure all loops have proper termination conditions to
+                  prevent freezing the application.
+                </CardDescription>
+              </Card>
+            </div>
+          </div>
         </section>
 
         {/* Toggle Component Section */}
@@ -206,28 +238,30 @@ export default function ComponentsPage() {
 
           <div className="bg-bg-surface border border-border-primary">
             <h3 className="text-lg font-bold p-8 pb-4">Types</h3>
-             <div className="space-y-0">
-               <DiffLine type="removed">
-                 <DiffLinePrefix />
-                 <DiffLineCode>var total = 0;</DiffLineCode>
-               </DiffLine>
-               <DiffLine type="added">
-                 <DiffLinePrefix />
-                 <DiffLineCode>const total = 0;</DiffLineCode>
-               </DiffLine>
-               <DiffLine type="context">
-                 <DiffLinePrefix />
-                 <DiffLineCode>{"for (let i = 0; i < items.length; i++) {"}</DiffLineCode>
-               </DiffLine>
-               <DiffLine type="removed">
-                 <DiffLinePrefix />
-                 <DiffLineCode>  total = total + items[i];</DiffLineCode>
-               </DiffLine>
-               <DiffLine type="added">
-                 <DiffLinePrefix />
-                 <DiffLineCode>  total += items[i];</DiffLineCode>
-               </DiffLine>
-             </div>
+            <div className="space-y-0">
+              <DiffLine type="removed">
+                <DiffLinePrefix />
+                <DiffLineCode>var total = 0;</DiffLineCode>
+              </DiffLine>
+              <DiffLine type="added">
+                <DiffLinePrefix />
+                <DiffLineCode>const total = 0;</DiffLineCode>
+              </DiffLine>
+              <DiffLine type="context">
+                <DiffLinePrefix />
+                <DiffLineCode>
+                  {"for (let i = 0; i < items.length; i++) {"}
+                </DiffLineCode>
+              </DiffLine>
+              <DiffLine type="removed">
+                <DiffLinePrefix />
+                <DiffLineCode> total = total + items[i];</DiffLineCode>
+              </DiffLine>
+              <DiffLine type="added">
+                <DiffLinePrefix />
+                <DiffLineCode> total += items[i];</DiffLineCode>
+              </DiffLine>
+            </div>
           </div>
         </section>
 
@@ -247,24 +281,28 @@ export default function ComponentsPage() {
               <span className="flex-1">Code Preview</span>
               <span className="w-24 text-right">Language</span>
             </div>
-             <TableRow scoreColor="accent-red">
-               <TableRowRank>1</TableRowRank>
-               <TableRowScore>2.1</TableRowScore>
-               <TableRowCode>{"function calculateTotal(items) { var total = 0; ..."}</TableRowCode>
-               <TableRowLanguage>javascript</TableRowLanguage>
-             </TableRow>
-             <TableRow scoreColor="accent-green">
-               <TableRowRank>2</TableRowRank>
-               <TableRowScore>7.5</TableRowScore>
-               <TableRowCode>{"const multiply = (a, b) => a * b;"}</TableRowCode>
-               <TableRowLanguage>typescript</TableRowLanguage>
-             </TableRow>
-             <TableRow scoreColor="accent-amber">
-               <TableRowRank>3</TableRowRank>
-               <TableRowScore>4.8</TableRowScore>
-               <TableRowCode>{"def process_data(items): return sum(items)"}</TableRowCode>
-               <TableRowLanguage>python</TableRowLanguage>
-             </TableRow>
+            <TableRow scoreColor="accent-red">
+              <TableRowRank>1</TableRowRank>
+              <TableRowScore>2.1</TableRowScore>
+              <TableRowCode>
+                {"function calculateTotal(items) { var total = 0; ..."}
+              </TableRowCode>
+              <TableRowLanguage>javascript</TableRowLanguage>
+            </TableRow>
+            <TableRow scoreColor="accent-green">
+              <TableRowRank>2</TableRowRank>
+              <TableRowScore>7.5</TableRowScore>
+              <TableRowCode>{"const multiply = (a, b) => a * b;"}</TableRowCode>
+              <TableRowLanguage>typescript</TableRowLanguage>
+            </TableRow>
+            <TableRow scoreColor="accent-amber">
+              <TableRowRank>3</TableRowRank>
+              <TableRowScore>4.8</TableRowScore>
+              <TableRowCode>
+                {"def process_data(items): return sum(items)"}
+              </TableRowCode>
+              <TableRowLanguage>python</TableRowLanguage>
+            </TableRow>
           </div>
         </section>
 

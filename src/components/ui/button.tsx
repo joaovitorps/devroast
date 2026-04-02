@@ -23,7 +23,7 @@ const buttonVariants = cva(
   ],
   {
     variants: {
-       variant: {
+      variant: {
         primary: [
           "bg-accent-green",
           "text-black",

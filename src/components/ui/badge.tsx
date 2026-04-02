@@ -21,7 +21,9 @@ const BadgeContext = React.createContext<BadgeContextType | undefined>(
 function useBadgeContext(): BadgeContextType {
   const context = React.useContext(BadgeContext);
   if (!context) {
-    throw new Error("Badge sub-components must be used within a Badge component");
+    throw new Error(
+      "Badge sub-components must be used within a Badge component"
+    );
   }
   return context;
 }
@@ -108,7 +110,14 @@ const BadgeDot = React.forwardRef<HTMLDivElement, BadgeDotProps>(
 
     return (
       <div
-        className={cn(["h-2", "w-2", "rounded-full", "shrink-0", dotColorClass, className])}
+        className={cn([
+          "h-2",
+          "w-2",
+          "rounded-full",
+          "shrink-0",
+          dotColorClass,
+          className,
+        ])}
         ref={ref}
         {...props}
       />

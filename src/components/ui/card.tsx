@@ -31,9 +31,7 @@ function CardProvider({
   children: React.ReactNode;
 }) {
   return (
-    <CardContext.Provider value={{ variant }}>
-      {children}
-    </CardContext.Provider>
+    <CardContext.Provider value={{ variant }}>{children}</CardContext.Provider>
   );
 }
 
@@ -150,22 +148,21 @@ CardTitle.displayName = "CardTitle";
 
 interface CardDescriptionProps extends React.HTMLAttributes<HTMLDivElement> {}
 
-const CardDescription = React.forwardRef<
-  HTMLDivElement,
-  CardDescriptionProps
->(({ className, ...props }, ref) => (
-  <div
-    className={cn([
-      "font-mono",
-      "text-xs",
-      "text-text-secondary",
-      "leading-relaxed",
-      className,
-    ])}
-    ref={ref}
-    {...props}
-  />
-));
+const CardDescription = React.forwardRef<HTMLDivElement, CardDescriptionProps>(
+  ({ className, ...props }, ref) => (
+    <div
+      className={cn([
+        "font-mono",
+        "text-xs",
+        "text-text-secondary",
+        "leading-relaxed",
+        className,
+      ])}
+      ref={ref}
+      {...props}
+    />
+  )
+);
 
 CardDescription.displayName = "CardDescription";
 

@@ -70,11 +70,7 @@ interface TableRowRankProps extends React.HTMLAttributes<HTMLDivElement> {}
 
 const TableRowRank = React.forwardRef<HTMLDivElement, TableRowRankProps>(
   ({ className, children, ...props }, ref) => (
-    <div
-      className={cn(["w-10", "shrink-0", className])}
-      ref={ref}
-      {...props}
-    >
+    <div className={cn(["w-10", "shrink-0", className])} ref={ref} {...props}>
       <span className={cn(["text-text-tertiary"])}>{children}</span>
     </div>
   )
@@ -95,14 +91,8 @@ const TableRowScore = React.forwardRef<HTMLDivElement, TableRowScoreProps>(
     }[scoreColor];
 
     return (
-      <div
-        className={cn(["w-15", "shrink-0", className])}
-        ref={ref}
-        {...props}
-      >
-        <span className={cn(["font-bold", scoreColorClass])}>
-          {children}
-        </span>
+      <div className={cn(["w-15", "shrink-0", className])} ref={ref} {...props}>
+        <span className={cn(["font-bold", scoreColorClass])}>{children}</span>
       </div>
     );
   }
@@ -143,4 +133,10 @@ TableRowLanguage.displayName = "TableRowLanguage";
 // EXPORTS
 // ============================================================================
 
-export { TableRow, TableRowRank, TableRowScore, TableRowCode, TableRowLanguage };
+export {
+  TableRow,
+  TableRowRank,
+  TableRowScore,
+  TableRowCode,
+  TableRowLanguage,
+};

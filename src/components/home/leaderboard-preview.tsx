@@ -9,7 +9,11 @@ import {
   TableRowCode,
   TableRowLanguage,
 } from "@/components/ui/table-row";
-import { CommentText, CommentTextPrefix, CommentTextContent } from "@/components/ui/comment-text";
+import {
+  CommentText,
+  CommentTextPrefix,
+  CommentTextContent,
+} from "@/components/ui/comment-text";
 
 export interface LeaderboardEntry {
   rank: string;
@@ -75,7 +79,7 @@ const LeaderboardPreview = React.forwardRef<
       subtitle = "the worst code on the internet, ranked by shame",
       ...props
     },
-    ref,
+    ref
   ) => {
     return (
       <div
@@ -91,7 +95,7 @@ const LeaderboardPreview = React.forwardRef<
             "transition-all",
             "duration-500",
           ],
-          className,
+          className
         )}
         {...props}
       >
@@ -107,49 +111,49 @@ const LeaderboardPreview = React.forwardRef<
               "w-full",
             ])}
           >
-              <div className={cn(["flex", "items-center", "gap-2"])}>
-                <span
-                  className={cn(["font-mono", "text-base", "text-accent-green"])}
-                >
-                  {"// "}
-                </span>
-               <h2
-                 className={cn([
-                   "font-mono",
-                   "text-xl",
-                   "font-bold",
-                   "text-text-primary",
-                 ])}
-               >
-                 {title}
-               </h2>
-             </div>
-             <button
-               type="button"
-               className={cn([
-                 "font-mono",
-                 "text-xs",
-                 "text-text-secondary",
-                 "border",
-                 "border-border-primary",
-                 "bg-transparent",
-                 "px-3",
-                 "py-1.5",
-                 "cursor-pointer",
-                 "transition-colors",
-                 "duration-200",
-                 "hover:text-text-primary",
-                 "hover:border-border-focus",
-                 "active:text-text-primary",
-               ])}
-             >
-               $ view_all {">>"}
-             </button>
+            <div className={cn(["flex", "items-center", "gap-2"])}>
+              <span
+                className={cn(["font-mono", "text-base", "text-accent-green"])}
+              >
+                {"// "}
+              </span>
+              <h2
+                className={cn([
+                  "font-mono",
+                  "text-xl",
+                  "font-bold",
+                  "text-text-primary",
+                ])}
+              >
+                {title}
+              </h2>
+            </div>
+            <button
+              type="button"
+              className={cn([
+                "font-mono",
+                "text-xs",
+                "text-text-secondary",
+                "border",
+                "border-border-primary",
+                "bg-transparent",
+                "px-3",
+                "py-1.5",
+                "cursor-pointer",
+                "transition-colors",
+                "duration-200",
+                "hover:text-text-primary",
+                "hover:border-border-focus",
+                "active:text-text-primary",
+              ])}
+            >
+              $ view_all {">>"}
+            </button>
           </div>
-           <CommentText size="sm">
-             <CommentTextPrefix />
-             <CommentTextContent>{subtitle}</CommentTextContent>
-           </CommentText>
+          <CommentText size="sm">
+            <CommentTextPrefix />
+            <CommentTextContent>{subtitle}</CommentTextContent>
+          </CommentText>
         </div>
 
         {/* Leaderboard Table */}
@@ -188,24 +192,24 @@ const LeaderboardPreview = React.forwardRef<
             <div className={cn(["w-24", "text-center"])}>lang</div>
           </div>
 
-           {entries.map((entry) => (
-             <div
-               key={entry.rank}
-               className={cn([
-                 "transition-all",
-                 "duration-200",
-                 "hover:bg-bg-surface",
-                 "hover:translate-x-2",
-               ])}
-             >
-               <TableRow scoreColor={entry.scoreColor}>
-                 <TableRowRank>{entry.rank}</TableRowRank>
-                 <TableRowScore>{entry.score}</TableRowScore>
-                 <TableRowCode>{entry.code}</TableRowCode>
-                 <TableRowLanguage>{entry.language}</TableRowLanguage>
-               </TableRow>
-             </div>
-           ))}
+          {entries.map(entry => (
+            <div
+              key={entry.rank}
+              className={cn([
+                "transition-all",
+                "duration-200",
+                "hover:bg-bg-surface",
+                "hover:translate-x-2",
+              ])}
+            >
+              <TableRow scoreColor={entry.scoreColor}>
+                <TableRowRank>{entry.rank}</TableRowRank>
+                <TableRowScore>{entry.score}</TableRowScore>
+                <TableRowCode>{entry.code}</TableRowCode>
+                <TableRowLanguage>{entry.language}</TableRowLanguage>
+              </TableRow>
+            </div>
+          ))}
         </div>
 
         {/* Footer Link */}
@@ -234,7 +238,7 @@ const LeaderboardPreview = React.forwardRef<
         </button>
       </div>
     );
-  },
+  }
 );
 
 LeaderboardPreview.displayName = "LeaderboardPreview";

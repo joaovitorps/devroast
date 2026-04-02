@@ -108,34 +108,29 @@ DiffLine.displayName = "DiffLine";
 
 interface DiffLinePrefixProps extends React.HTMLAttributes<HTMLSpanElement> {}
 
-const DiffLinePrefix = React.forwardRef<
-  HTMLSpanElement,
-  DiffLinePrefixProps
->(({ className, ...props }, ref) => {
-  const { type } = useDiffLineContext();
+const DiffLinePrefix = React.forwardRef<HTMLSpanElement, DiffLinePrefixProps>(
+  ({ className, ...props }, ref) => {
+    const { type } = useDiffLineContext();
 
-  const prefixColor = {
-    added: "text-accent-green",
-    removed: "text-accent-red",
-    context: "text-text-tertiary",
-  }[type];
+    const prefixColor = {
+      added: "text-accent-green",
+      removed: "text-accent-red",
+      context: "text-text-tertiary",
+    }[type];
 
-  const prefix = {
-    added: "+",
-    removed: "-",
-    context: " ",
-  }[type];
+    const prefix = {
+      added: "+",
+      removed: "-",
+      context: " ",
+    }[type];
 
-  return (
-    <span
-      className={cn([prefixColor, className])}
-      ref={ref}
-      {...props}
-    >
-      {prefix}
-    </span>
-  );
-});
+    return (
+      <span className={cn([prefixColor, className])} ref={ref} {...props}>
+        {prefix}
+      </span>
+    );
+  }
+);
 
 DiffLinePrefix.displayName = "DiffLinePrefix";
 
@@ -152,11 +147,7 @@ const DiffLineCode = React.forwardRef<HTMLSpanElement, DiffLineCodeProps>(
     }[type];
 
     return (
-      <span
-        className={cn([textColor, className])}
-        ref={ref}
-        {...props}
-      >
+      <span className={cn([textColor, className])} ref={ref} {...props}>
         {children}
       </span>
     );
